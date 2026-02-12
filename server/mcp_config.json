@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "sqlMCP": {
+      "command": "/Users/shilpah/.local/bin/uv",
+      "args": [
+        "run",
+        "--frozen",
+        "--with",
+        "mcp[cli]",
+        "--with",
+        "pymysql",
+        "mcp",
+        "run",
+        "/Users/shilpah/Documents/projects/test-automation-using-mcp/server/mcp/sql_mcp_server.py"
+      ]
+    },
+    "playwrightMCP": {
+      "command": "/Users/shilpah/.local/bin/uv",
+      "args": [
+        "run",
+        "--frozen",
+        "--with",
+        "mcp[cli]",
+        "--with",
+        "playwright",
+        "mcp",
+        "run",
+        "/Users/shilpah/Documents/projects/test-automation-using-mcp/server/mcp/playwright_mcp_server.py"
+      ]
+    },
+    "excelMCP": {
+      "command": "/Users/shilpah/.local/bin/uv",
+      "args": [
+        "run",
+        "--frozen",
+        "--with",
+        "mcp[cli]",
+        "--with",
+        "openpyxl",
+        "mcp",
+        "run",
+        "/Users/shilpah/Documents/projects/test-automation-using-mcp/server/mcp/excel_mcp_server.py"
+      ]
+    }
+  }
+}
